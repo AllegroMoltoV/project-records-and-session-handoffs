@@ -26,6 +26,10 @@ Provide the active task and the project's recording conventions. The skill suppo
 
 Open [Project Records and Session Handoffs on Agensi](https://www.agensi.io/skills/project-records-and-session-handoffs). With Agensi connected, ask your agent to run `start-here` from `project-records-and-session-handoffs` for this project. Review the proposed changes to project instructions.
 
+## Move from Team Habits
+
+The original Team Habits listing has been retired. Choose the skills to move. For Agensi, request a partial migration with this pack's `start-here`. For a direct install, verify the selected local skills in a fresh session instead. After verification, remove only the corresponding unchanged calls to the retired listing. Review custom rules separately. Keep local instructions and other selections intact. Report remaining retired calls, including any independent plan review without a replacement.
+
 ## Rebuild the Agensi package
 
 The `main` branch is the source for this pack. From the repository root, run the following code with Python 3. It reads committed bytes directly from Git so local line endings do not affect the package. The archive includes the [Agensi setup instructions](agensi/start-here.md) under their distribution path. The script prints the source commit and refuses to overwrite an existing archive.

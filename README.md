@@ -1,5 +1,7 @@
 # Project Records and Session Handoffs
 
+[![a11v lab](https://a11v.dev/badge.svg)](https://a11v.dev/team-habits)
+
 Put decisions, checks and blockers where the next session can find them, with one authoritative record for each fact.
 
 ## Install in a project
@@ -56,3 +58,11 @@ Compare the extracted paths and SHA-256 digests with the intended release before
 ## License
 
 [MIT](LICENSE)
+
+---
+
+<img src="https://raw.githubusercontent.com/AllegroMoltoV/a11v-dev/main/site/assets/logo-on-light.svg#gh-light-mode-only" alt="a11v lab" width="120"><img src="https://raw.githubusercontent.com/AllegroMoltoV/a11v-dev/main/site/assets/logo-on-dark.svg#gh-dark-mode-only" alt="a11v lab" width="120">
+
+by [a11v lab](https://a11v.dev/team-habits).
+
+a11v lab のロゴは、このリポジトリのライセンスの対象外です。 / The a11v lab logo is not covered by this repository's license.
